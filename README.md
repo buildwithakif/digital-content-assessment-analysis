@@ -54,3 +54,7 @@ This is an independent practice project focused on reviewing fictional digital c
 
 ## Disclaimer
 This is an independent educational project. It is not affiliated with Google or YouTube and does not represent professional content moderation experience.
+
+## Dashboard Preview
+
+![Content Assessment Dashboard](dashboard_digital_content.png)
